@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRYPTEXA - Classic Cryptography Web App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>CRYPTEXA</h1>
+        <p>Classic Cryptography Web Application</p>
+    </header>
+
+    <div class="form-section">
+        <label>Pilih Algoritma</label>
+        <select id="algorithm">
+            <option value="vigenere">Vigenere Cipher</option>
+            <option value="affine">Affine Cipher</option>
+            <option value="playfair">Playfair Cipher</option>
+            <option value="hill">Hill Cipher (2x2)</option>
+            <option value="enigma">Enigma Cipher</option>
+        </select>
+
+        <label>Masukkan Teks</label>
+        <textarea id="text" placeholder="Masukkan plainteks atau cipherteks..."></textarea>
+
+        <label>Masukkan Key</label>
+        <input type="text" id="key" placeholder="Contoh: KEY atau 5,8 atau 3,3,2,5">
+
+        <div class="button-group">
+            <button onclick="encrypt()">Encrypt</button>
+            <button onclick="decrypt()">Decrypt</button>
+        </div>
+    </div>
+
+    <div class="result-section">
+        <h2>Hasil Proses</h2>
+        <table>
+            <tr><th>Algoritma</th><td id="resultAlgorithm">-</td></tr>
+            <tr><th>Mode</th><td id="resultMode">-</td></tr>
+            <tr><th>Input</th><td id="resultInput">-</td></tr>
+            <tr><th>Key</th><td id="resultKey">-</td></tr>
+            <tr><th>Output</th><td id="resultOutput">-</td></tr>
+        </table>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

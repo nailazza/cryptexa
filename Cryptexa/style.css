@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0a192f, #112240, #1f4068);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 90%;
+    height: 92vh;
+    background: #f4f9ff;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+    overflow-y: auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-size: 36px;
+    letter-spacing: 2px;
+    color: #0a192f;
+}
+
+header p {
+    color: #1f4068;
+    margin-top: 5px;
+}
+
+label {
+    font-weight: 600;
+    margin-top: 10px;
+    display: block;
+}
+
+textarea, input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px 0;
+    border-radius: 12px;
+    border: 1px solid #b0cfff;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 90px;
+    resize: none;
+}
+
+.button-group {
+    text-align: center;
+    margin: 15px 0;
+}
+
+button {
+    padding: 12px 25px;
+    margin: 5px 10px;
+    border: none;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:first-child {
+    background: #162447;
+    color: white;
+}
+
+button:last-child {
+    background: #4da8ff;
+    color: #0a192f;
+}
+
+button:hover {
+    transform: translateY(-3px);
+}
+
+.result-section {
+    margin-top: 20px;
+}
+
+.result-section h2 {
+    margin-bottom: 10px;
+    color: #0a192f;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #e6f2ff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    width: 160px;
+    background: #1f4068;
+    color: white;
+}
+
+td {
+    background: #f4f9ff;
+    font-weight: 500;
+}
+
+tr:nth-child(even) td {
+    background: #dbe9ff;
+}
